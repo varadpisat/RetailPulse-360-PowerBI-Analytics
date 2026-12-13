@@ -6,7 +6,7 @@
 **RetailPulse 360** is an interactive 6-page executive Power BI analytics solution built on the **Olist Brazilian E-Commerce Dataset** (~100,000 orders across 2016–2018). The project transforms raw multi-table transactional logs, customer reviews, payment installments, geolocation coordinates, and warehouse stock records into an actionable decision-support system.
 
 * 📄 **[View Full 6-Page Executive PDF Report](RetailPulse_360_Dashboard%20pdf.pdf)**
-* 📊 **[Download Interactive Power BI File (.pbix)](RetailPulse_360_Dashboard.pbix)**
+* 📊 **[Download Interactive Power BI File (.pbix)](https://drive.google.com/file/d/1sDHjl7j1yXlD9XG-iG8TsjuoXf5jic7h/view?usp=sharing)**
 
 ---
 
