@@ -1,11 +1,11 @@
 # RetailPulse 360 | End-to-End E-Commerce Business Intelligence Solution
 
-![Executive Overview](01_Executive_Overview.png)
+![Executive Overview](01_Executive_Overview.png.jpg)
 
 ## 📌 Project Overview
 **RetailPulse 360** is an interactive 6-page executive Power BI analytics solution built on the **Olist Brazilian E-Commerce Dataset** (~100,000 orders across 2016–2018). The project transforms raw multi-table transactional logs, customer reviews, payment installments, geolocation coordinates, and warehouse stock records into an actionable decision-support system.
 
-* 📄 **[View Full 6-Page Executive PDF Report](RetailPulse_360_Executive_Report.pdf)**
+* 📄 **[View Full 6-Page Executive PDF Report](RetailPulse_360_Dashboard%20pdf.pdf)**
 * 📊 **[Download Interactive Power BI File (.pbix)](RetailPulse_360_Dashboard.pbix)**
 
 ---
@@ -50,24 +50,24 @@
 
 ### 1. Executive Overview
 *Top-line Revenue, Gross Profit, Orders, AOV, On-Time Delivery %, Monthly Trends, Top 5 Categories, and SLA vs. Review Score impact.*
-![Executive Overview](01_Executive_Overview.png)
+![Executive Overview](01_Executive_Overview.png.jpg)
 
 ### 2. Sales Analysis
 *GMV, YTD Revenue, MoM Growth %, Payment Method Mix, Day-of-Week seasonality, and Installment vs. AOV scaling.*
-![Sales Analysis](02_Sales_Analysis.png)
+![Sales Analysis](02_Sales_Analysis.png.jpg)
 
 ### 3. Customer & Regional Analytics
 *Unique vs. Repeat Buyers, RFM Customer Segmentation, Brazil State Revenue Map, Top 10 States, and Top 15 VIP Customers.*
-![Customer & Regional Analytics](03_Customer_Regional.png)
+![Customer & Regional Analytics](03_Customer_Regional.png.jpg)
 
 ### 4. Product & Inventory Health
 *Category Margin vs. Volume Scatter Matrix, Top 10 Profit Categories, Warehouse Stock Status Donut, and Urgent Stockout/Reorder Action Table.*
-![Product & Inventory Health](04_Product_Inventory.png)
+![Product & Inventory Health](04_Product_Inventory.png.jpg)
 
 ### 5. Forecasting & AI Insights
 *3-Month Revenue Forecast (95% confidence band), AI Late-Delivery Root Cause Decomposition Tree, Category Rank Ribbon Chart, and SLA Target Gauge.*
-![Forecasting & AI Insights](05_Forecasting_AI.png)
+![Forecasting & AI Insights](05_Forecasting_AI.png.jpg)
 
 ### 6. Key Insights & Strategic Action Plan
 *Executive decision brief summarizing root-cause findings and prioritized commercial, retention, and supply-chain actions.*
-![Insights & Strategic Actions](06_Insights_Actions.png)
+![Insights & Strategic Actions](06_Insights_Actions.png.jpg)
